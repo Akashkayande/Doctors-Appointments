@@ -1,52 +1,27 @@
-# -----------------
 # Node modules
-# -----------------
-node_modules/
 admin/node_modules/
 frontend/node_modules/
 backend/node_modules/
 
-# -----------------
-# Builds / Production folders
-# -----------------
+# Build/dist folders
 admin/build/
 frontend/build/
 backend/dist/
 backend/build/
 
-# -----------------
-# Environment variables
-# -----------------
+# Environment files
 *.env
 admin/.env
 frontend/.env
 backend/.env
 
-# -----------------
 # Logs
-# -----------------
 logs
 *.log
-*.log.*
-pids
-*.pid
-*.seed
-*.pid.lock
 
-# -----------------
 # IDE / OS files
-# -----------------
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
 *.swp
-
-# -----------------
-# Misc
-# -----------------
-coverage/
-.cache/
-.parcel-cache/
-.next/
-out/
