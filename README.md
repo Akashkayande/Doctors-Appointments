@@ -1,0 +1,1 @@
+I create the Doctor management System using (MERN)stack. features=>user book their appointments ,online payment intigration,update userProfile. Also have admin pannel =>admin manage the all appointments ,add a new doctor, Also have Doctor pannel=>doctor manage their appointments,manage and update their profile,this project ui is very good and responsive
